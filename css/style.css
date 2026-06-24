@@ -1,0 +1,115 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #dedede;
+  margin: 0;
+  padding: 10px;
+}
+
+h1 {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 32px;
+}
+
+a {
+  color: #000;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+}
+
+p {
+  font-size: 25px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+figure {
+  margin: 0;
+  padding: 10px;
+  border: 3px solid #444;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+figcaption {
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
+
+@media screen and (min-width: 772px) {
+
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  figure {
+    border-radius: 50%;
+    overflow: hidden;
+  }
+
+  figure:last-child {
+    grid-column: 1 / span 2;
+  }
+
+}
+
+@media screen and (min-width: 992px) {
+
+  figure {
+    border-radius: 0;
+    overflow: visible;
+  }
+
+  figure:nth-child(3n) {
+    grid-column: 1 / span 2;
+  }
+
+  figure:last-child {
+    grid-column: auto;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+}
+
+@media (prefers-color-scheme: dark) {
+
+  body {
+    background-color: #121212;
+    color: white;
+  }
+
+  figure {
+    background-color: #333333;
+    color: #ffff99;
+    border-color: black;
+  }
+
+  a {
+    color: #ffff99;
+  }
+
+}
